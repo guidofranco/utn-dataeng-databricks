@@ -44,7 +44,7 @@ resources:
             notebook_path: ${workspace.file_path}/notebooks/02_gold_metrics
             source: WORKSPACE
       schedule:
-          quartz_cron_expression: '0 * * * *'
+          quartz_cron_expression: '0 0 9 * * ?'
           pause_status: 'UNPAUSED'
           timezone_id: 'UTC'
       queue:
